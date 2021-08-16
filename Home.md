@@ -1,6 +1,6 @@
 # Baza Jednolitych Rzeczowych Wykazów Akt dla gmin
 
-Baza różnych wydań JRWA
+Część składowa projektu EZDArchiver wydzielona jako odrębne repozytorium ze względu na uniwersalny charakter. Zawiera pliki źródłowe Jednolitych Rzeczowych Wykazów Akt.
 
 Informacje
 Dostępne formaty:
