@@ -13,7 +13,7 @@ Część składowa projektu EZDArchiver wydzielona jako odrębne repozytorium ze
  - sql
 
 ## Import do arkuszy kalkulacyjnych
-Podczas importu należy wybrać kodowanie utf-8, kolumny rozdzielone ;, format danych tekst. W innym przypadku numery klas zostaną źle zinterpretowane.
+Podczas importu należy wybrać kodowanie `utf-8`, kolumny rozdzielone `;`, format danych tekst. W innym przypadku numery klas zostaną źle zinterpretowane.
 
 ## Wydania
 - 0.0-beta Pre-release
